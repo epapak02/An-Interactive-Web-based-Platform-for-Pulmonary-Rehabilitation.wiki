@@ -18,4 +18,4 @@ Purpose of project: Improve the learning of the students before they attend for 
 * The web-platform should be developed under the the idea that it can be included in different web-platform or grow further to include for modules and material.
 * The web-platform should be responsive mostly in computers and tablets. 
 * Evaluation: Ask the help of students and seniors in the Pulmonary Rehabilitation team. Confidence Questioners before and after a student visits the page. Check the usability, Validity, Specificity of the Design. On-line evaluation from the ECP tech.  
-![](file:///afs/inf.ed.ac.uk/user/s16/s1679937/Pictures/Screenshot%20from%202017-03-22%2013-09-24.png)
+![](https://github.com/epapak02/An-Interactive-Web-based-Platform-for-Pulmonary-Rehabilitation/blob/master/Screenshot%20from%202017-03-22%2013-09-24.png)
