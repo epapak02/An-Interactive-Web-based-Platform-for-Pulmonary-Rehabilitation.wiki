@@ -2,7 +2,6 @@
 
 -Target audience: Physiotherapy students that needs to get prepare for their practise at the Edinburgh Community Pulmonary Rehabilitation team.
 -The material will be divided in four units and it would take up to 10 hours for the student to finish it. It includes videos, lectures, articles, Quizzes(regular question answering,Multiple choice, Fill the gaps questions), Scenarios. 
-![](file:///afs/inf.ed.ac.uk/user/s16/s1679937/Pictures/Screenshot%20from%202017-03-22%2013-09-24.png)
 -The structure of each unit will be as followed: 
       1. Introduction of the module 
       2. Sub modules of the material(4-6 screens)
