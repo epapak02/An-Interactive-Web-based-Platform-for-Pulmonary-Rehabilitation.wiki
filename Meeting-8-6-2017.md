@@ -6,7 +6,7 @@
  
 ### Reading until Next Meeting (15/6/2017):
 * Studying the techniques for extracting requirements as mentioned in IRP:
-        * Interviews 
+Interviews*  
         * Questionnaires 
         * Use Cases 
         * Personas
