@@ -5,11 +5,7 @@
 * Prioritize the requirements of the project and end up with a clear goal for the project.
  
 ### Reading until Next Meeting (15/6/2017):
-* Studying the techniques for extracting requirements as mentioned in IRP: 
-* * Interviews 
-* * Questionnaires 
-* * Use Cases 
-* * Personas
+* Studying the techniques for extracting requirements as mentioned in IRP: * Interviews * Questionnaires * Use Cases * Perso nas
 * Search in the literature about any new ideas and researches for technique-exercises relevant to the project. Search in a variety of tutoring systems. 
 * Search in the literature how the flow (how to transfer the user in different pages in the WebSite and the interactions) can affect the goal of the project. 
  
