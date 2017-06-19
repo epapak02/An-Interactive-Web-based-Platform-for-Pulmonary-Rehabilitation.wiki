@@ -6,4 +6,5 @@ Read the article Using thematic analysis in psychology.
 
 http://www.tandfonline.com/doi/pdf/10.1191/1478088706qp063oa
 
+Finish Transcript of the Interview 16/6/2017.
 Start coding.
